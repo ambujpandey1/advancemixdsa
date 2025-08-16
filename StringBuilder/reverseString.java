@@ -1,0 +1,19 @@
+package StringBuilder;
+
+public class reverseString {
+  public static void main(String[] args) {
+    StringBuilder sb = new StringBuilder("hello");
+    System.out.println(sb);
+
+    for (int i = 0; i < sb.length() / 2; i++) {
+      int front = i;
+      int back = sb.length() - 1 - i;
+
+      char frintChar = sb.charAt(front);
+      char backChar = sb.charAt(back);
+      sb.setCharAt(front, backChar);
+      sb.setCharAt(back, frintChar);
+    }
+    System.out.println(sb);
+  }
+}
